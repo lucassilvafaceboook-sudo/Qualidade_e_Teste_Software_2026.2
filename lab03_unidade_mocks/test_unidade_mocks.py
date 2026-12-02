@@ -12,7 +12,7 @@ from servico_pagamento import ServicoPagamento
 def test_desconto_cupom_iteam10_aaa():
     # Arrange (Preparação)
     valor_original = 200.00
-    cupom = "ITEAM10"
+    cupom = " iteam10 "
 
     # Act (Ação)
     valor_final = calcular_desconto(valor_original, cupom=cupom)
